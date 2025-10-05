@@ -1,0 +1,77 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Oswald", sans-serif;
+  color: #000000;
+}
+
+.introduction {
+  min-height: 700px;
+  display: flex; /* use flex container to align everything nicely */
+  flex-direction: column; /* align everything vertically */
+  justify-content: center; /* move everything towards the center horizontally */
+  align-items: center;
+  padding: 40px 15%;
+  background-color: #F5F5DC;
+  text-align: center;
+  animation: fadeIn 2.3s ease-in-out; /* plays the fade-in animation for the first 2.3 sec */
+}
+
+.title{
+  font-weight: bold; 
+  font-size: 70px; 
+  margin-bottom: 70px; 
+}
+
+.introduction p{
+  font-size: 20px; 
+}
+
+.scroll {
+  margin-top: 40px;
+  font-size: 20px;
+  color: #000000;
+  animation: bounce 3s infinite;
+}
+
+.parallax {
+  height: 100%;
+  background-attachment: fixed; /* keep the background image fixed */
+  background-position: center;
+  background-repeat: no-repeat; /* show the background image only once */
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: white;
+}
+
+/* set background image for each scene */
+.scene1 { background-image: url("Media/scene1.png"); }
+.scene2 { background-image: url("Media/scene2.png"); }
+.scene3 { background-image: url("Media/scene3.png"); }
+.scene4 { background-image: url("Media/scene4.png"); }
+.scene5 { background-image: url("Media/scene5.png"); }
+
+/* design for caption */
+.caption {
+  background: rgba(28, 25, 25, 0.4); /* box color */
+  padding: 20px 40px;
+  border-radius: 10px; /* make the edge round */
+  font-size: 28px;
+  max-width: 78%;
+}
+
+/* Settings for animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* moves up and down by 20px */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
